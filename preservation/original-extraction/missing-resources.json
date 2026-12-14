@@ -1,0 +1,44 @@
+[
+  {
+    "url": "http://linsonbreastlawsuit.com:80/images/anim_newwithtext.gif",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://linsonbreastlawsuit.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://linsonbreastlawsuit.com:80/images/breastreduction_banner.png",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://linsonbreastlawsuit.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://linsonbreastlawsuit.com:80/images/linsonbreastlawsuit_final.png",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://linsonbreastlawsuit.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.linsonbreastlawsuit.com:80/images/anim_newwithtext.gif",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.linsonbreastlawsuit.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.linsonbreastlawsuit.com:80/images/breastreduction_banner.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.linsonbreastlawsuit.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.linsonbreastlawsuit.com:80/images/linsonbreastlawsuit_final.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.linsonbreastlawsuit.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.stinsonbreastreduction.com",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://linsonbreastlawsuit.com:80/",
+    "depth": 1
+  }
+]

@@ -1,0 +1,176 @@
+{
+  "config": {
+    "url": "https://linsonbreastlawsuit.com/",
+    "output": "linsonbreastlawsuit_2020",
+    "timestamp": "20201111203407",
+    "strategy": "nearest",
+    "from_timestamp": null,
+    "to_timestamp": null,
+    "scope_type": "domain",
+    "scope": null,
+    "statuses": [
+      "200",
+      "3xx"
+    ],
+    "mime_types": [],
+    "exclude_mime_types": [],
+    "all_timestamps": false,
+    "external_hosts": [],
+    "external_depth": 0,
+    "external_budget": 0,
+    "discover_javascript": true,
+    "verify_digests": true,
+    "export_warc": false,
+    "workers": 1,
+    "delay": 0.75,
+    "page_size": 5000,
+    "inventory_only": false
+  },
+  "capture_records": 13,
+  "captures": [
+    {
+      "urlkey": "com,linsonbreastlawsuit)/images/anim_newwithtext.gif",
+      "timestamp": "20181027192007",
+      "original": "http://linsonbreastlawsuit.com/images/anim_newwithtext.gif",
+      "mimetype": "image/gif",
+      "statuscode": "200",
+      "digest": "X4JJE4EW5NNECO44JU7XDOFIVVATNHEB",
+      "length": "95649",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,linsonbreastlawsuit)/images/linsonbreastlawsuit_final.png",
+      "timestamp": "20181027192007",
+      "original": "http://linsonbreastlawsuit.com/images/linsonbreastlawsuit_final.png",
+      "mimetype": "image/png",
+      "statuscode": "200",
+      "digest": "7A755WHBUJ6O4SJWNR7LJHWLLDBRI2UZ",
+      "length": "237367",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,linsonbreastlawsuit)/images/stinsonbreastreductionbannerbg.png",
+      "timestamp": "20181027192007",
+      "original": "http://linsonbreastlawsuit.com/images/stinsonbreastreductionbannerbg.png",
+      "mimetype": "image/png",
+      "statuscode": "200",
+      "digest": "OZJW2DFARGAFBD2CEQQX5R63AREROBPG",
+      "length": "3942",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,linsonbreastlawsuit)/images/breastreduction_banner.png",
+      "timestamp": "20181027192008",
+      "original": "http://linsonbreastlawsuit.com/images/breastreduction_banner.png",
+      "mimetype": "image/png",
+      "statuscode": "200",
+      "digest": "YROKODTOIACENLI5HDCSZRGCBPN2NQ4O",
+      "length": "114752",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,linsonbreastlawsuit)/",
+      "timestamp": "20200220011924",
+      "original": "http://linsonbreastlawsuit.com:80/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "TC3VVE47QUYWEZ2HPKJ6CPPLKOHZV53V",
+      "length": "1780",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,linsonbreastlawsuit)/images/anim_newwithtext.gif",
+      "timestamp": "20200225172848",
+      "original": "http://www.linsonbreastlawsuit.com/images/anim_newwithtext.gif",
+      "mimetype": "image/gif",
+      "statuscode": "200",
+      "digest": "X4JJE4EW5NNECO44JU7XDOFIVVATNHEB",
+      "length": "95648",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,linsonbreastlawsuit)/images/breastreduction_banner.png",
+      "timestamp": "20200225172848",
+      "original": "http://www.linsonbreastlawsuit.com/images/breastreduction_banner.png",
+      "mimetype": "image/png",
+      "statuscode": "200",
+      "digest": "YROKODTOIACENLI5HDCSZRGCBPN2NQ4O",
+      "length": "114761",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,linsonbreastlawsuit)/images/linsonbreastlawsuit_final.png",
+      "timestamp": "20200225172848",
+      "original": "http://www.linsonbreastlawsuit.com/images/linsonbreastlawsuit_final.png",
+      "mimetype": "image/png",
+      "statuscode": "200",
+      "digest": "7A755WHBUJ6O4SJWNR7LJHWLLDBRI2UZ",
+      "length": "237378",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,linsonbreastlawsuit)/images/stinsonbreastreductionbannerbg.png",
+      "timestamp": "20200225172848",
+      "original": "http://www.linsonbreastlawsuit.com/images/stinsonbreastreductionbannerbg.png",
+      "mimetype": "image/png",
+      "statuscode": "200",
+      "digest": "OZJW2DFARGAFBD2CEQQX5R63AREROBPG",
+      "length": "3948",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,linsonbreastlawsuit)/",
+      "timestamp": "20200731173930",
+      "original": "http://www.linsonbreastlawsuit.com:80/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "TC3VVE47QUYWEZ2HPKJ6CPPLKOHZV53V",
+      "length": "1784",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,linsonbreastlawsuit)/",
+      "timestamp": "20201101020349",
+      "original": "http://www.linsonbreastlawsuit.com/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "TC3VVE47QUYWEZ2HPKJ6CPPLKOHZV53V",
+      "length": "2111",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,linsonbreastlawsuit)/",
+      "timestamp": "20201105231831",
+      "original": "http://linsonbreastlawsuit.com/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "TC3VVE47QUYWEZ2HPKJ6CPPLKOHZV53V",
+      "length": "1569",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,linsonbreastlawsuit)/",
+      "timestamp": "20201111203407",
+      "original": "http://linsonbreastlawsuit.com//",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "TC3VVE47QUYWEZ2HPKJ6CPPLKOHZV53V",
+      "length": "1571",
+      "source": "scope",
+      "depth": 0
+    }
+  ],
+  "missing_for_snapshot_strategy": []
+}
