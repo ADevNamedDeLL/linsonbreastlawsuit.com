@@ -4,9 +4,9 @@
 
 Archived reconstruction of the Linson Breast Lawsuit website captured on November 11, 2020.
 
-## Archived source
+**Click <a href="https://adevnameddell.github.io/linsonbreastlawsuit.com/" target="_blank" rel="noopener noreferrer">here</a> to see the site online**
 
-**[Click here to see the site online](https://web.archive.org/web/20201111203407/http://linsonbreastlawsuit.com/)**
+The aim is to retain the original presentation, content, imagery, navigation, and overall layout while keeping recovered assets available locally where possible.
 
 ## Project files
 
