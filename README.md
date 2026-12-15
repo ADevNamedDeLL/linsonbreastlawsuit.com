@@ -18,7 +18,7 @@ The aim is to retain the original presentation, content, imagery, navigation, an
 
 The original page content, imagery, colours, and visual styling have been retained. A preservation disclaimer footer has been added below the original page content. No replacement assets or additional page content have been introduced.
 
-## Run locally
+## Or Run locally
 
 Open `index.html` in a browser, or run a local server from this directory:
 
